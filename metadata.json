@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "source": "翻墙123",
-  "sourceUpdatedAt": "2026-12-31T09:00:02+00:00",
-  "publishedAt": "2026-12-31T09:22:40.121Z",
+  "sourceUpdatedAt": "2026-12-31T21:00:03+00:00",
+  "publishedAt": "2026-12-31T21:08:04.382Z",
   "counts": {
-    "clash": 3826,
-    "v2ray": 4216,
-    "singbox": 4191
+    "clash": 2995,
+    "v2ray": 3280,
+    "singbox": 3250
   },
   "files": {
     "clash.yaml": {
-      "sha256": "cdf1b3c8a974134663b34e4d5ccbeac0eb858c8d89219fb6984cb200059abb46",
-      "bytes": 1417713
+      "sha256": "1e2842c23cbb9d95a183b96ff56ed7eeb9e7a90aa9f9dea08dbdde3236449cc3",
+      "bytes": 949909
     },
     "v2ray.txt": {
-      "sha256": "0e87dd4b95e2fb18baaa1c789f12f344c32b7951fa86aa5bf89baa1865205ee4",
-      "bytes": 1264900
+      "sha256": "7f66caa22e6ed5e6514db389767475adbe97c156ab013ca73ce823840659051b",
+      "bytes": 953016
     },
     "sing-box.json": {
-      "sha256": "49d0a8948e1a212c7c3901d8ee0c183e13868d244e07e6c775adca000fec1620",
-      "bytes": 1254283
+      "sha256": "645d0b3166751adbe45106846f34746ea842f600d983aae542d763c9f72edd26",
+      "bytes": 894573
     }
   }
 }
